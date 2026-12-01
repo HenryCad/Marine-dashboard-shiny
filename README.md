@@ -2,7 +2,7 @@
 
 # Dashboard Copernicus marine services
 
-Petit dashboard R (Shiny) pour explorer les données de copernicus marine (CNEMS)
+Petit dashboard R (Shiny) pour explorer les données de copernicus marine (CMEMS)
 Données explorées : SST, sea_level, waves
 Visualisation : Cartes, séries statistiques et temporelles, exportation .csv
 
