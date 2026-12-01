@@ -6,14 +6,14 @@ Petit dashboard R (Shiny) pour explorer les données de copernicus marine (CNEMS
 Données explorées : SST, sea_level, waves
 Visualisation : Cartes, séries statistiques et temporelles, exportation .csv
 
-##Fonctionalités
+## Fonctionalités
 
 -**Cartes** (plotly) 
 -**Séries temporelles** : moyenne et écart-type
 -**Statistique** : min/max/moyenne à la date et tendance décennale
 -**Export .csv** : export des données filtrées
 
-##Variables proposées
+## Variables proposées
 | Variable | Produit CMEMS | Dataset ID |
 | SST | GLOBAL_ANALYSISFORECAST_PHY_001_024 | `cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m` |
 | Niveau de mer (zos) | GLOBAL_ANALYSISFORECAST_PHY_001_024 | `cmems_mod_glo_phy_anfc_0.083deg_P1D-m` |
@@ -23,13 +23,13 @@ Visualisation : Cartes, séries statistiques et temporelles, exportation .csv
 Les identifiants peuvent évoluer!
 catalogues CNEMS : (https://data.marine.copernicus.eu/products)
 
-##Installation
+## Installation
 
 ```r
 install.packages(c("shiny", "bslib", "plotly", "DT",
                    "dplyr", "tidyr", "lubridate", "terra"))
 ```
-##Données réelles
+## Données réelles
 
 1. créer un compte gratuit chez Copernicus : <https://data.marine.copernicus.eu>.
 2. installez et authentifiez la toolbox copernicus.
@@ -41,7 +41,7 @@ install.packages(c("shiny", "bslib", "plotly", "DT",
 shiny::runApp("app.R")
 ```
 
-##Personnalisation
+## Personnalisation
 
 -**Nouvelle variable** : ajoutez une entrée "VARIABLE" dans app.r et "DATASETS" dans download_data.R avec le dataset ID et le nom de variable CMEMS.
 -**Nouvelle zone** : ajoutez une entrée "ZONE" dans app.r
