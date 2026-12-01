@@ -46,3 +46,7 @@ shiny::runApp("app.R")
 -**Nouvelle variable** : ajoutez une entrée "VARIABLE" dans app.r et "DATASETS" dans download_data.R avec le dataset ID et le nom de variable CMEMS.
 -**Nouvelle zone** : ajoutez une entrée "ZONE" dans app.r
 -**Résolution/performance** : réduisez la zone ou la période dans download_data.R pour augmenter la vitesse d'exécution.
+
+screenshot d'exemple:
+
+<img width="2534" height="1282" alt="Capture d&#39;écran 2026-12-01 132951" src="https://github.com/user-attachments/assets/bfb7306a-1391-447b-8e79-a6ff858af5fe" />
