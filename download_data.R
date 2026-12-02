@@ -1,4 +1,3 @@
-#!/usr/bin/env Rscript
 # Téléchargement des données Copernicus Marine (CMEMS) pour le dashboard.
 # Prérequis : compte gratuit sur data.marine.copernicus.eu, puis :
 #   pip install copernicusmarine
