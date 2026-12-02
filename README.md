@@ -21,7 +21,7 @@ Visualisation : Cartes, séries statistiques et temporelles, exportation .csv
 | Vagues (VHM0) | GLOBAL_ANALYSISFORECAST_WAV_001_027 | `cmems_mod_glo_wav_anfc_0.083deg_PT3H-i` |
 
 Les identifiants peuvent évoluer!
-catalogues CNEMS : (https://data.marine.copernicus.eu/products)
+catalogues CMEMS : (https://data.marine.copernicus.eu/products)
 
 ## Installation
 
